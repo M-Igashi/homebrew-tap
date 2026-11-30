@@ -1,9 +1,9 @@
 class Mp3rgain < Formula
   desc "Lossless MP3/M4A volume adjustment - a modern mp3gain replacement written in Rust"
   homepage "https://mp3rgain.tyna.ninja/"
-  url "https://github.com/M-Igashi/mp3rgain/releases/download/v3.17.2/mp3rgain-v3.17.2-macos-universal.tar.gz"
-  sha256 "bf3b56967648a35cb3ffa31d8cc7811229aaac97b06bdeadf1bc8d3fd95744e3"
-  version "3.17.2"
+  url "https://github.com/M-Igashi/mp3rgain/releases/download/v3.18.0/mp3rgain-v3.18.0-macos-universal.tar.gz"
+  sha256 "cea4d72fc5a0099472a400c9daaca4798c61c89ad23457f9db7966044d23bb86"
+  version "3.18.0"
   license "MIT"
 
   def install
