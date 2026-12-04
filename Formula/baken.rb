@@ -1,9 +1,9 @@
 class Baken < Formula
   desc "Audio loudness analyzer and gain adjustment tool for mastering and DJ workflows"
   homepage "https://github.com/M-Igashi/baken"
-  url "https://github.com/M-Igashi/baken/releases/download/v4.16.0/baken-v4.16.0-macos-universal.tar.gz"
-  sha256 "212a5dd6e4a99006ba12cdd8171b9d7e3f9764007e6264ce2daa04b084be80a8"
-  version "4.16.0"
+  url "https://github.com/M-Igashi/baken/releases/download/v4.17.0/baken-v4.17.0-macos-universal.tar.gz"
+  sha256 "25ab37add14230b6e8dc24193b51682e99dda0a9f1e19b2f6a6c936f156c97bd"
+  version "4.17.0"
   license "MIT"
 
   depends_on "ffmpeg"
