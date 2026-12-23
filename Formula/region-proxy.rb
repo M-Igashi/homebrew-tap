@@ -1,12 +1,12 @@
 class RegionProxy < Formula
   desc "CLI tool to create a SOCKS proxy through AWS EC2 in any region"
   homepage "https://github.com/M-Igashi/region-proxy"
-  version "2.0.5"
+  version "2.1.0"
   license "MIT"
 
   on_macos do
     url "https://github.com/M-Igashi/region-proxy/releases/download/v#{version}/region-proxy-v#{version}-macos.tar.gz"
-    sha256 "80ea9cc004e6b778ba3197e5022d811a7e157ea06fc953928841ba9b6719ebf6"
+    sha256 "e5bdd0f08ef7692c86e5d41ae4846bd7df0da69230861ce7a4045743c1c747e9"
   end
 
   def install
