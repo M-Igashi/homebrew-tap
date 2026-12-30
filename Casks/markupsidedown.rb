@@ -1,6 +1,6 @@
 cask "markupsidedown" do
-  version "1.0.5"
-  sha256 "51e3b6456494f3093ec6ee7421e995893fe401f6a5c1d546b5c33ca6fffc0c3a"
+  version "1.0.7"
+  sha256 "03db8baa134d17b2ad87525f019a4f0efe773f6fdb2788885c22d2527a7f9c64"
 
   url "https://github.com/M-Igashi/markupsidedown/releases/download/v#{version}/MarkUpsideDown_#{version}_aarch64.dmg"
   name "MarkUpsideDown"
