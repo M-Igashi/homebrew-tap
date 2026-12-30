@@ -1,6 +1,6 @@
 cask "mp3rgui" do
-  version "3.20.2"
-  sha256 "201d9916d05eacff004b98803d8cfec600ddccf4b7375b96239968a9372e1531"
+  version "3.20.3"
+  sha256 "9f0d8f2e6486cad184d2ba37b8d19bf06157f7e20086b6d7fcfd2ad59500d84b"
 
   url "https://github.com/M-Igashi/mp3rgain/releases/download/v#{version}/mp3rgui-v#{version}-macos-universal.dmg"
   name "mp3rgui"
